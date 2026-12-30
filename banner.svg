@@ -1,3 +1,32 @@
+<svg width="880" height="170" viewBox="0 0 880 170" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <pattern id="subtleDots" x="0" y="0" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#cbd5e1" opacity="0.55" />
+    </pattern>
+    <linearGradient id="topBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="50%" stop-color="#0d9488" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="880" height="170" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2" />
+  <rect width="880" height="170" rx="12" fill="url(#subtleDots)" />
+
+  
+  <rect x="0" y="0" width="880" height="4" rx="2" fill="url(#topBar)" />
+
+  
+  <text x="440" y="76" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="40" font-weight="700" fill="#0f172a" letter-spacing="-0.6">Aastha Rami</text>
+
+  
+  <rect x="412" y="92" width="56" height="3" rx="1.5" fill="#059669" />
+
+  
+  <text x="440" y="122" text-anchor="middle" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="14.5" fill="#475569">AI/ML &amp; Generative AI Engineering  ·  Full-Stack Developer</text>
+  <text x="440" y="144" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#64748b">@AsthaRami</text>
+</svg>
 <svg width="880" height="200" viewBox="0 0 880 200" xmlns="http://www.w3.org/2000/svg">
   <defs>
     <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
