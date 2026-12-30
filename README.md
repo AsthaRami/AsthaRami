@@ -1,6 +1,5 @@
 <img src="./banner.svg" alt="Aastha Rami Banner" width="100%" />
 
-
 Final-year **B.Tech Information Technology** student transitioning into **AI/ML & Generative AI Engineering**.  
 I enjoy building end-to-end systems—from **Hybrid RAG and Multi-Agent workflows** to **full-stack web deployments** using Python and React.
 
