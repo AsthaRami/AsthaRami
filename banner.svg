@@ -1,0 +1,62 @@
+<svg width="880" height="200" viewBox="0 0 880 200" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#ecfdf5" />
+    </linearGradient>
+    <linearGradient id="nameGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="100%" stop-color="#0d9488" />
+    </linearGradient>
+    <linearGradient id="underline" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669" />
+      <stop offset="70%" stop-color="#14b8a6" />
+      <stop offset="100%" stop-color="#14b8a6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  
+  <rect width="880" height="200" rx="16" fill="url(#bg)" stroke="#e2e8f0" stroke-width="1.5" />
+
+  
+  <path d="M22 36 V22 H36" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M22 164 V178 H36" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M844 22 H858 V36" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+  <path d="M844 178 H858 V164" fill="none" stroke="#cbd5e1" stroke-width="1.5" />
+
+  
+  <text x="64" y="96" font-family="system-ui, -apple-system, Segoe UI, sans-serif" font-size="48" font-weight="800" fill="#0f172a" letter-spacing="-1">
+    Aastha <tspan fill="url(#nameGrad)">Rami</tspan>
+  </text>
+
+  
+  <rect x="64" y="109" width="290" height="3" rx="1.5" fill="url(#underline)" />
+
+  
+  <text x="64" y="138" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13.5" fill="#64748b">@AsthaRami · AI &amp; GenAI Engineer in the making</text>
+
+  
+  <g transform="translate(615, 42)">
+    
+    <circle cx="115" cy="58" r="64" fill="none" stroke="#99f6e4" stroke-width="1" stroke-dasharray="4 4" opacity="0.7" />
+
+    
+    <line x1="115" y1="22" x2="115" y2="94" stroke="#5eead4" stroke-width="1.5" />
+
+    
+    <rect x="42" y="6" width="146" height="26" rx="13" fill="#ffffff" stroke="#0d9488" stroke-width="1.4" />
+    <circle cx="58" cy="19" r="4" fill="#0d9488" />
+    <text x="72" y="23" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#0f172a">Query · Retrieve</text>
+
+    
+    <rect x="26" y="45" width="178" height="26" rx="13" fill="#ecfdf5" stroke="#059669" stroke-width="1.6" />
+    <circle cx="42" cy="58" r="4" fill="#059669" />
+    <text x="56" y="62" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#065f46">Agents · Hybrid RAG</text>
+
+    
+    <rect x="42" y="84" width="146" height="26" rx="13" fill="#ffffff" stroke="#0d9488" stroke-width="1.4" />
+    <circle cx="58" cy="97" r="4" fill="#14b8a6" />
+    <text x="72" y="101" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="600" fill="#0f172a">Cited · Deployed</text>
+  </g>
+</svg>
