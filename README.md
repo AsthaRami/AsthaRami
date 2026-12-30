@@ -1,3 +1,4 @@
+<img src="./banner.svg" alt="Aastha Rami Banner" width="100%" />
 # Hi, I'm Aastha Rami
 
 Final-year **B.Tech Information Technology** student transitioning into **AI/ML & Generative AI Engineering**.  
