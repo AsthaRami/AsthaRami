@@ -17,7 +17,7 @@
   <a href="https://tomato-ai-platform-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Tomato_AI-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Tomato AI" /></a>
 <br />
 </div>
----
+
 
 I'm **Aastha Rami**, an 8th-semester **B.Tech Information Technology** student at **Krishna School of Emerging Technology and Applied Research (KSET), KPGU** (Gujarat, India), transitioning into **AI/ML & Generative AI Engineering**.
 
