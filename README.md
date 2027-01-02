@@ -21,14 +21,15 @@
 
 ## About Me
 
-I'm **Aastha Rami**, an 8th-semester **B.Tech Information Technology** student at **Krishna School of Emerging Technology and Applied Research (KSET), KPGU** (Gujarat, India), transitioning into **AI/ML & Generative AI Engineering**.
 
-- **What I build:** End-to-end AI applications—from **Hybrid RAG (FAISS + BM25)** and **LangGraph Multi-Agent workflows** to **LLM Gateways** and **Computer Vision** web apps.
-- **Research & Recognition:** Submitted an AI-based crop stress detection manuscript for **NIIS 2027**; selected for the **SAP Educate to Employ (E2E)** program and **QSpiders** incubation cohort.
-- **Currently Exploring:** RAG evaluation, low-latency LLM routing, and **SAP Analytics Cloud**.
-- **Availability:** Open to **AI/ML, Generative AI, and Full-Stack AI** internships and entry-level roles.
-
----
+```text
+Aastha Rami
+├── Education       B.Tech IT (8th Sem) · KSET, KPGU (Gujarat, India)
+├── Focus           AI/ML, Generative AI & Full-Stack Development
+├── What I Build    Hybrid RAG (FAISS + BM25), LangGraph Agents, LLM Gateways & CV Apps
+├── Recognition     NIIS 2027 Manuscript · SAP E2E · QSpiders Cohort
+├── Exploring       RAG Evaluation, Low-Latency LLM Routing & SAP Analytics Cloud
+└── Availability    Open to AI/ML, GenAI & Full-Stack AI roles
 
 ## Featured Portfolio Projects
 
