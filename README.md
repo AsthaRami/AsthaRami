@@ -137,11 +137,13 @@ I'm **Aastha Rami**, an 8th-semester **B.Tech Information Technology** student a
 ## GitHub Activity
 
 <div align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=AsthaRami&show_icons=true&hide_border=true&title_color=059669&icon_color=0d9488&text_color=334155&bg_color=f8fafc" alt="Aastha's GitHub Stats" />
-  <img height="165" src="https://streak-stats.demolab.com/?user=AsthaRami&hide_border=true&ring=059669&fire=0d9488&currStreakLabel=059669&background=f8fafc&sideLabels=334155&dates=64748b" alt="GitHub Streak" />
+  <img height="175" src="https://streak-stats.demolab.com/?user=AsthaRami&hide_border=true&ring=059669&fire=0d9488&currStreakLabel=059669&background=f8fafc&sideLabels=334155&dates=64748b" alt="GitHub Streak" />
 </div>
 
 <br />
 
-<!-- Animated Wave Footer -->
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d9488,50:059669,100:0f172a&height=110&section=footer&text=Let's%20Connect%20%26%20Build%20Something%20Great!&fontSize=20&fontColor=ffffff&fontAlignY=70" alt="Footer Wave" />
+---
+
+<p align="center">
+  <em>Let's connect and build something great! Open to <strong>AI/ML</strong>, <strong>Generative AI</strong> &amp; <strong>Full-Stack AI</strong> roles.</em>
+</p>
