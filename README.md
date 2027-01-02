@@ -1,6 +1,6 @@
 <!-- Animated Wave Header -->
 <img src="./banner.svg" alt="Aastha Rami Banner" width="100%" />
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:059669,100:0d9488&height=210&section=header&text=Aastha%20Rami&fontSize=56&fontColor=ffffff&fontAlignY=38&desc=AI%2FML%20%26%20Generative%20AI%20Engineer%20%C2%B7%20Full-Stack%20Developer&descSize=18&descAlignY=58&animation=fadeIn" alt="Aastha Rami Header" />
+
 
 <!-- Live Typing Animation -->
 <div align="center">
