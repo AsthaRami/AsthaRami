@@ -83,7 +83,7 @@ I'm **Aastha Rami**, an 8th-semester **B.Tech Information Technology** student a
         <li>Backed by academic manuscript submitted to NIIS 2027</li>
       </ul>
       <p>
-        <a href="https://astharami.github.io"><img src="https://img.shields.io/badge/Live_App-059669?style=flat-square&logo=githubpages&logoColor=white" /></a>
+        <a href="https://astharami.github.io/AI-CROPSTRESS/"><img src="https://img.shields.io/badge/Live_App-059669?style=flat-square&logo=githubpages&logoColor=white" /></a>
         <a href="https://github.com/AsthaRami/AI-CROPSTRESS"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" /></a>
       </p>
       <code>TensorFlow</code> <code>YOLOv8</code> <code>OpenCV</code> <code>Flask</code> <code>React.js</code>
