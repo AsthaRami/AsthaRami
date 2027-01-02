@@ -10,21 +10,11 @@
 
   <br />
 
-  <!-- Quick Action Badges -->
-  <a href="https://www.linkedin.com/in/astha-rami-51b356320">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:ramiaastha80@gmail.com">
-    <img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-  <a href="https://multi-agent-appdesk-4zstaexhzgnnsadktsga9r.streamlit.app/">
-    <img src="https://img.shields.io/badge/Live_Demo-Policy_Ops-059669?style=for-the-badge&logo=streamlit&logoColor=white" alt="Policy Ops" />
-  </a>
-  <a href="https://tomato-ai-platform-seven.vercel.app">
-    <img src="https://img.shields.io/badge/Live_Demo-Tomato_AI-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Tomato AI" />
-  </a>
-</div>
-
+<!-- Quick Action Badges -->
+  <a href="https://www.linkedin.com/in/astha-rami-51b356320"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>&nbsp;
+  <a href="mailto:ramiaastha80@gmail.com"><img src="https://img.shields.io/badge/Email_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>&nbsp;
+  <a href="https://multi-agent-appdesk-4zstaexhzgnnsadktsga9r.streamlit.app/"><img src="https://img.shields.io/badge/Live_Demo-Policy_Ops-059669?style=for-the-badge&logo=streamlit&logoColor=white" alt="Policy Ops" /></a>&nbsp;
+  <a href="https://tomato-ai-platform-seven.vercel.app"><img src="https://img.shields.io/badge/Live_Demo-Tomato_AI-0d9488?style=for-the-badge&logo=vercel&logoColor=white" alt="Tomato AI" /></a>
 <br />
 
 ---
